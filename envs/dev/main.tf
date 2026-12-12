@@ -1,5 +1,4 @@
-# ZenPharma Dev Environment — managed via GitHub Actions CI/CD
-
+# 2.ZenPharma Dev Environment — managed via GitHub Actions CI/CD
 locals {
   project = "pharma"
   env     = "dev"
